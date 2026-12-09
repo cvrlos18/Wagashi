@@ -1,0 +1,116 @@
+/* Estilo general de Wagashi */
+
+.root {
+    -fx-background-color: #FFF7F3;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+/* Etiquetas */
+
+.label {
+    -fx-text-fill: #63434B;
+}
+
+.titulo {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #63434B;
+}
+
+.subtitulo {
+    -fx-font-size: 16px;
+    -fx-text-fill: #A66B80;
+}
+
+/* Campos de texto */
+
+.text-field, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #E8B9CB;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #D88BA7;
+}
+
+/* Tabla de productos */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #E8B9CB;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #F8D7E3;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-pref-height: 40px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #63434B;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-cell-size: 35px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #FFF1F5;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #E8B9CB;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #63434B;
+}
+
+/* Botones */
+
+.button {
+    -fx-background-color: #D88BA7;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 22px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #C47493;
+}
+
+#btnEditar {
+    -fx-background-color: #F8D7E3;
+    -fx-text-fill: #63434B;
+}
+
+#btnEditar:hover {
+    -fx-background-color: #E8B9CB;
+}
+
+#btnEliminar {
+    -fx-background-color: #B96878;
+}
+
+#btnEliminar:hover {
+    -fx-background-color: #A35262;
+}
+
+/* Mensajes */
+
+#lblMensaje {
+    -fx-font-weight: bold;
+}

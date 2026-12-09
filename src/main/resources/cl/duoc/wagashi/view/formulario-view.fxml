@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      prefWidth="600.0"
+      spacing="12.0"
+      stylesheets="@wagashi.css">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label fx:id="lblTitulo"
+           text="Registrar producto"
+           styleClass="titulo"/>
+
+    <Label text="Complete los datos del producto"
+           styleClass="subtitulo"/>
+
+    <Separator/>
+
+    <GridPane hgap="15" vgap="10">
+
+        <columnConstraints>
+            <ColumnConstraints minWidth="140"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Código:"
+               GridPane.rowIndex="0"/>
+
+        <TextField fx:id="txtCodigo"
+                   promptText="PROD001"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="0"/>
+
+        <Label text="Tipo de producto:"
+               GridPane.rowIndex="1"/>
+
+        <ComboBox fx:id="cbTipo"
+                  promptText="Seleccione el tipo"
+                  maxWidth="Infinity"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="1"/>
+
+        <Label text="Nombre:"
+               GridPane.rowIndex="2"/>
+
+        <TextField fx:id="txtNombre"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="2"/>
+
+        <Label text="Precio base:"
+               GridPane.rowIndex="3"/>
+
+        <TextField fx:id="txtPrecioBase"
+                   promptText="Ejemplo: 5000"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="3"/>
+
+        <Label text="Estado:"
+               GridPane.rowIndex="4"/>
+
+        <ComboBox fx:id="cbEstado"
+                  maxWidth="Infinity"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="4"/>
+
+    </GridPane>
+
+    <Separator/>
+
+    <Label text="Datos del pedido"
+           styleClass="subtitulo"/>
+
+    <ComboBox fx:id="cbPedido"
+              promptText="Seleccione un pedido existente"
+              maxWidth="Infinity"/>
+
+    <CheckBox fx:id="chkNuevoPedido"
+              text="Registrar un nuevo pedido"/>
+
+    <GridPane hgap="15" vgap="10">
+
+        <columnConstraints>
+            <ColumnConstraints minWidth="140"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Código del pedido:"
+               GridPane.rowIndex="0"/>
+
+        <TextField fx:id="txtCodigoPedido"
+                   promptText="PED001"
+                   disable="true"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="0"/>
+
+        <Label text="Nombre del cliente:"
+               GridPane.rowIndex="1"/>
+
+        <TextField fx:id="txtCliente"
+                   disable="true"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="1"/>
+
+    </GridPane>
+
+    <Separator/>
+
+    <Label text="Características del pastel"
+           styleClass="subtitulo"/>
+
+    <VBox fx:id="panelPastel"
+          spacing="10"
+          disable="true">
+
+        <ComboBox fx:id="cbSabor"
+                  promptText="Seleccione el sabor"
+                  maxWidth="Infinity"/>
+
+        <HBox spacing="20">
+
+            <CheckBox fx:id="chkChantilli"
+                      text="Agregar chantilli"/>
+
+            <CheckBox fx:id="chkFruta"
+                      text="Agregar fruta"/>
+
+        </HBox>
+
+    </VBox>
+
+    <Separator/>
+
+    <Label text="Características del waffle"
+           styleClass="subtitulo"/>
+
+    <VBox fx:id="panelWaffles"
+          spacing="10"
+          disable="true">
+
+        <ComboBox fx:id="cbCategoria"
+                  promptText="Seleccione la categoría"
+                  maxWidth="Infinity"/>
+
+        <CheckBox fx:id="chkCrema"
+                  text="Agregar crema"/>
+
+    </VBox>
+
+    <Separator/>
+
+    <Label fx:id="lblMensajeFormulario"
+           wrapText="true"
+           minHeight="25"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+
+        <Button fx:id="btnGuardar"
+                text="Guardar"/>
+
+        <Button fx:id="btnCancelar"
+                text="Cancelar"/>
+
+    </HBox>
+
+</VBox>
