@@ -54,7 +54,7 @@ estados de preparación y entrega.
 - dao: operaciones de persistencia de datos.
 - conexion: conexión JDBC con la base de datos.
 - view: archivos FXML y estilos CSS.
-- scripts: script de creación de la base de datos.
+- scripts: script SQL (`wagashi_mysql.sql`) y diagrama MER con diccionario de datos (`MER_wagashi_db.pdf`).
 
 ## Instrucciones de ejecución
 
@@ -66,6 +66,12 @@ estados de preparación y entrega.
    en una instalación nueva de la base de datos.
 6. Verificar los datos de conexión en ConexionBD.java.
 7. Ejecutar la clase Launcher.java.
+
+## Modelo de Datos (3FN)
+
+- **Esquema relacional:** Documentado en `scripts/MER_wagashi_db.pdf` (diagrama y diccionario de datos).
+- **Tablas:** `tipo_producto` (catálogo de tipos), `pedido` (datos del cliente y código de pedido) y `producto` (datos comunes y específicos de pasteles y waffles).
+- **Integridad transaccional:** El registro conjunto de un pedido nuevo y su producto se ejecuta mediante transacciones JDBC (`commit` / `rollback`).
 
 ## Configuración de la base de datos
 
